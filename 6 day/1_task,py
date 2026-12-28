@@ -1,0 +1,11 @@
+def print_square():
+    while True:
+        try:
+            number = float(input('Введите число: ').replace(',', '.'))
+        except ValueError:
+            print('Ошибка, введите число, например 5 или 3.5!')
+        else:
+            print(f'Квадрат числа {number:g} = {number ** 2:g}')
+            break
+            
+print_square()
